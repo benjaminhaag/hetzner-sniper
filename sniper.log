@@ -1,0 +1,164 @@
+nohup: ignoring input
+[2026-12-10 12:43:56] SSH_KEYS leer – verwende alle SSH-Keys des Projekts: Benny Green, kw3-production
+[2026-12-10 12:43:56] Leiter (klein -> groß): cx23 < cx33 < cx43 < cx53   Jackpot: cx53
+[2026-12-10 12:43:56] Standorte: alle, die der Typ anbietet   Upgrade: an   Intervall 60s
+[2026-12-10 12:43:56] Server 'sniped-server' existiert bereits: ID 179910999, Typ cx33, Standort fsn1, Status off, IPv4 167.233.138.61, IPv6 2a01:4f8:c013:770a::/64
+[2026-12-10 12:43:57] #1 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:57] #1 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:44:59] #2 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:44:59] #2 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:46:03] #3 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:46:03] #3 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:47:06] #4 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:47:07] #4 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:48:08] #5 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:48:09] #5 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:49:10] #6 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:49:10] #6 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:05] Abbruch angefordert – beende nach aktuellem Schritt (nochmal Strg+C = sofort).
+[2026-12-10 12:50:05] Beendet. Server 'sniped-server' bleibt als cx33 bestehen (kostet weiter!). Neustart des Tools setzt das Upgraden fort.
+nohup: ignoring input
+[2026-12-10 12:50:24] SSH_KEYS leer – verwende alle SSH-Keys des Projekts: Benny Green, kw3-production
+[2026-12-10 12:50:24] Leiter (klein -> groß): cx23 < cx33 < cx43 < cx53   Jackpot: cx53
+[2026-12-10 12:50:24] Standorte: alle, die der Typ anbietet   Upgrade: an   Intervall 60s
+[2026-12-10 12:50:24] #1 create cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:24] #1 create cx53@nbg1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:24] #1 create cx53@hel1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:24] #1 create cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:24] #1 create cx43@nbg1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:24] #1 create cx43@hel1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:50:25] ======================================================================
+[2026-12-10 12:50:25] GESICHERT: 'sniped-server-2' als cx33 in fsn1 – ID 179912120, Typ cx33, Standort fsn1, Status initializing, IPv4 46.225.147.183, IPv6 2a01:4f8:c013:2d98::/64
+[2026-12-10 12:50:25] Antwort gespeichert in ./created-sniped-server-2.json (chmod 600)
+[2026-12-10 12:50:25] ======================================================================
+[2026-12-10 12:51:27] #2 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:51:27] #2 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:52:28] #3 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:52:28] #3 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:53:32] #4 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:53:32] #4 upgrade cx33->cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:54:37] #5 upgrade cx33->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:55:57] ======================================================================
+[2026-12-10 12:55:57] UPGRADE: cx33 -> cx43 – ID 179912120, Typ cx43, Standort fsn1, Status running, IPv4 46.225.147.183, IPv6 2a01:4f8:c013:2d98::/64
+[2026-12-10 12:55:57] Ergebnisdatei aktualisiert: ./created-sniped-server-2.json
+[2026-12-10 12:55:57] ======================================================================
+[2026-12-10 12:55:59] #6 upgrade: Server läuft – change_type nur im ausgeschalteten Zustand möglich. Ausschalten, dann geht's weiter.
+[2026-12-10 12:57:03] #7 upgrade: Server läuft – change_type nur im ausgeschalteten Zustand möglich. Ausschalten, dann geht's weiter.
+[2026-12-10 12:58:06] #8 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:59:08] #9 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:00:10] #10 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:01:14] #11 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:02:18] #12 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:03:21] #13 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:04:23] #14 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:05:23] #15 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:06:28] #16 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:07:32] #17 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:08:33] #18 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:09:37] #19 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:10:40] #20 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:11:44] #21 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:12:44] #22 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:13:47] #23 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:14:50] #24 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:15:51] #25 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:16:55] #26 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:17:58] #27 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:18:59] #28 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:20:01] #29 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:21:05] #30 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:22:08] #31 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:23:11] #32 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:24:12] #33 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:25:16] #34 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:26:16] #35 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:27:18] #36 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:28:20] #37 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:29:25] #38 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:30:30] #39 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:31:30] #40 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:32:33] #41 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:33:36] #42 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:34:38] #43 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:35:42] #44 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:36:44] #45 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:37:45] #46 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:38:48] #47 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:39:52] #48 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:40:55] #49 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:41:55] #50 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:42:57] #51 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:43:58] #52 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:45:02] #53 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:46:03] #54 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:47:06] #55 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:48:10] #56 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:49:14] #57 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:50:18] #58 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:51:19] #59 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:52:23] #60 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:53:26] #61 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:54:27] #62 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:55:31] #63 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:56:34] #64 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:57:34] #65 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:58:35] #66 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 13:59:39] #67 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:00:41] #68 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:01:46] #69 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:02:49] #70 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:03:51] #71 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:04:55] #72 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:05:56] #73 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:07:01] #74 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:08:05] #75 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:09:09] #76 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:10:10] #77 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:11:11] #78 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:12:14] #79 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:13:15] #80 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:14:17] #81 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:15:19] #82 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:16:23] #83 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:17:28] #84 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:18:28] #85 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:19:29] #86 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:20:32] #87 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:21:36] #88 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:22:36] #89 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:23:41] #90 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:24:44] #91 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:25:44] #92 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:26:46] #93 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:27:50] #94 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:28:51] #95 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:29:54] #96 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:30:58] #97 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:32:01] #98 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:33:04] #99 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:34:08] #100 upgrade cx43->cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:35:09] Abbruch angefordert – beende nach aktuellem Schritt (nochmal Strg+C = sofort).
+[2026-12-10 14:35:10] Beendet. Server 'sniped-server-2' bleibt als cx43 bestehen (kostet weiter!). Neustart des Tools setzt das Upgraden fort.
+nohup: ignoring input
+[2026-12-10 14:36:58] SSH_KEYS leer – verwende alle SSH-Keys des Projekts: Benny Green, kw3-production
+[2026-12-10 14:36:58] Leiter (klein -> groß): cax11 < cax21 < cax31 < cax41   Jackpot: cax41
+[2026-12-10 14:36:58] Standorte: alle, die der Typ anbietet   Upgrade: an   Intervall 60s
+[2026-12-10 14:36:58] #1 create cax41: Account-Limit überschritten (shared core limit exceeded {"limits": [{"name": "server_shared_cores_limit"}]}) – Typ wird ab jetzt übersprungen.
+[2026-12-10 14:36:58] #1 create cax31@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:36:59] ======================================================================
+[2026-12-10 14:36:59] GESICHERT: 'sniped-server' als cax31 in nbg1 – ID 179928591, Typ cax31, Standort nbg1, Status initializing, IPv4 2.31.124.221, IPv6 2a01:4f8:1c1a:e224::/64
+[2026-12-10 14:36:59] Antwort gespeichert in ./created-sniped-server.json (chmod 600)
+[2026-12-10 14:36:59] ======================================================================
+[2026-12-10 14:38:17] Abbruch angefordert – beende nach aktuellem Schritt (nochmal Strg+C = sofort).
+[2026-12-10 14:38:18] Beendet. Server 'sniped-server' bleibt als cax31 bestehen (kostet weiter!). Neustart des Tools setzt das Upgraden fort.
+nohup: ignoring input
+[2026-12-10 14:38:31] SSH_KEYS leer – verwende alle SSH-Keys des Projekts: Benny Green, kw3-production
+[2026-12-10 14:38:31] Leiter (klein -> groß): cax11 < cax21 < cax31 < cax41   Jackpot: cax41
+[2026-12-10 14:38:31] Standorte: alle, die der Typ anbietet   Upgrade: an   Intervall 60s
+[2026-12-10 14:38:31] #1 create cax41@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:38:32] #1 create cax41@nbg1: nicht verfügbar (resource_unavailable).
+[2026-12-10 14:38:32] ======================================================================
+[2026-12-10 14:38:32] GESICHERT: 'sniped-server' als cax41 in hel1 – ID 179928775, Typ cax41, Standort hel1, Status initializing, IPv4 5.222.107.235, IPv6 2a01:4f9:c018:9aca::/64
+[2026-12-10 14:38:32] Antwort gespeichert in ./created-sniped-server.json (chmod 600)
+[2026-12-10 14:38:32] ======================================================================
+[2026-12-10 14:38:38] JACKPOT: 'sniped-server' ist ein cax41. Fertig – Server ist aus, bei Bedarf einschalten.

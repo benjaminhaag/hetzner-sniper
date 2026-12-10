@@ -1,0 +1,15 @@
+[2026-12-10 12:43:03] SSH_KEYS leer – verwende alle SSH-Keys des Projekts: Benny Green, kw3-production
+[2026-12-10 12:43:03] Leiter (klein -> groß): cx23 < cx33 < cx43 < cx53   Jackpot: cx53
+[2026-12-10 12:43:03] Standorte: alle, die der Typ anbietet   Upgrade: an   Intervall 60s
+[2026-12-10 12:43:03] #1 create cx53@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:03] #1 create cx53@nbg1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:03] #1 create cx53@hel1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:03] #1 create cx43@fsn1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:03] #1 create cx43@nbg1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:03] #1 create cx43@hel1: nicht verfügbar (resource_unavailable).
+[2026-12-10 12:43:04] ======================================================================
+[2026-12-10 12:43:04] GESICHERT: 'sniped-server' als cx33 in fsn1 – ID 179910999, Typ cx33, Standort fsn1, Status initializing, IPv4 167.233.138.61, IPv6 2a01:4f8:c013:770a::/64
+[2026-12-10 12:43:04] Antwort gespeichert in ./created-sniped-server.json (chmod 600)
+[2026-12-10 12:43:04] ======================================================================
+[2026-12-10 12:43:06] Abbruch angefordert – beende nach aktuellem Schritt (nochmal Strg+C = sofort).
+[2026-12-10 12:43:15] Beendet. Server 'sniped-server' bleibt als cx33 bestehen (kostet weiter!). Neustart des Tools setzt das Upgraden fort.
